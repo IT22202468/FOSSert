@@ -204,4 +204,4 @@ Tests must use fake SMTP clients and must never send real email. Keep copyrighte
 
 ## License
 
-This repository does not currently contain a `LICENSE` file. No open-source license permissions are granted until the project owner adds one. The included Bitstream Vera font is supplied through ReportLab under its own font license; uploaded fonts and templates remain subject to their respective licenses.
+Released under the [MIT License](LICENSE). The included Bitstream Vera font is supplied through ReportLab under its own font license; uploaded fonts and templates remain subject to their respective licenses.
